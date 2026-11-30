@@ -1,5 +1,5 @@
 {% set name = "sshfs" %}
-{% set version = "2026.11.0" %}
+{% set version = "2026.11.1" %}
 
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/sshfs-{{ version }}.tar.gz
-  sha256: 8229abfa131948fc11f0a75780a4e906b80d37dcefa5e1564d78e94d73d0e93a
+  sha256: 7f10dc95d5cd21e37a954152f81e251370610983ffb99cef580323c9e7834e34
 
 build:
   number: 0
